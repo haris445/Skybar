@@ -1,0 +1,6 @@
+skybar update 1
+version=0.9.0
+size=4178509
+sha256=1fb4b0c97172bbfd6eb81626e4c6030123841fac4fdea5b538ea2dccf78c5e7f
+news=Skybar can now update itself
+sig=ac70358b2d71ee96db7073a28b68b54eab3dc9694a712a9e5b5dfd3ce81b357a7ac277bd49edd6b9d0d9c61ecb3fac6eceac3e5e5979cb49fac3486ae41b6676

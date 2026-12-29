@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+# Signed: changing even a line ending makes Skybar refuse the update.
+public/update.txt -text
+*.exe binary
+*.webp binary
+*.woff2 binary
+*.ico binary
