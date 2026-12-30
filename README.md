@@ -2,7 +2,7 @@
 
 A smart notch for Windows 10 and 11: music, calendar, Wi-Fi, files and messages at the top of your screen.
 
-**[Open the website and download Skybar](https://haris445.github.io/Skybar/)**
+**[Open the website and download Skybar](https://getskybar.netlify.app/)**
 
 This repository holds the website and the installer it offers.
 
@@ -24,4 +24,4 @@ The website's address is inside the app (`D:/NotchApp/app/site.txt`), so the web
 
 ## Put it online
 
-Push to `main`. GitHub builds the site and publishes it by itself (`.github/workflows/publish.yml`).
+Push to `main`. Netlify builds the site and publishes it by itself (project `getskybar`).
